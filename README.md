@@ -16,4 +16,4 @@ Above all, the purpose of **Unsolved Murders Archive** is to help preserve the m
 
 ## Project Status
 
-The project is currently under development as part of the **ASP.NET Fundamentals** course at SoftUni.
+The project is currently under development as an independent, non-commercial personal project.
